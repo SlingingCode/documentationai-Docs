@@ -1,0 +1,93 @@
+---
+title: About
+description: Learn what the Starter Kit documentation site includes, how it is structured, and how to customize it for your own project.
+---
+
+## What the Starter Kit includes
+
+Starter Kit provides a working documentation site you edit with MDX, structured navigation, and built-in layouts for docs, API reference, help center, and changelog.
+
+<Callout kind="info">
+
+Replace or remove all placeholder content before sharing your site publicly so the docs accurately reflect your own product.
+
+</Callout>
+
+## Core capabilities
+
+<Columns cols="3">
+
+<Card title="MDX-based pages" href="/components" icon="code">
+
+Author content in MDX so you can mix markdown with UI components like callouts, steps, tabs, and cards without custom setup.
+
+</Card>
+
+<Card title="Config-driven navigation" href="/quickstart" icon="settings">
+
+Control sidebar groups, tab order, and page paths through a single `documentation.json` file instead of editing code.
+
+</Card>
+
+<Card title="Reusable UI components" href="/components" icon="layers">
+
+Use documented components such as Callout, Steps, Tabs, Code, Images, and Cards/Columns to keep pages consistent and scannable.
+
+</Card>
+
+<Card title="API Reference from OpenAPI" href="/authentication" icon="database">
+
+Populate the API Reference tab from an `openapi.yaml` file. Replace the sample spec with your own or remove the tab if you do not need it.
+
+</Card>
+
+<Card title="Help Center templates" href="/help-center" icon="help-circle">
+
+Start with pre-wired FAQ, Troubleshooting, and Guides sections so you can add support content without designing layouts.
+
+</Card>
+
+<Card title="Theming and brand colors" href="/introduction" icon="palette">
+
+Align the site with your brand by updating configured colors for light and dark modes in the theme settings.
+
+</Card>
+
+</Columns>
+
+## How content is structured
+
+Starter Kit organizes content into top-level tabs that match common documentation needs:
+
+- **Documentation** — Core guides such as About, Introduction, Quickstart, and component references.
+- **API Reference** — An authentication overview plus endpoints generated from the bundled `openapi.yaml`.
+- **Help Center** — FAQ, troubleshooting, and guide templates wired to example pages you can replace.
+- **Changelog** — A focused place to record updates using structured entries.
+
+This structure gives you a complete but minimal site you adapt to your own project scope.
+
+## How to customize
+
+Use this short checklist to make the Starter Kit your own.
+
+<Steps>
+
+<Step title="Review the starter layout" icon="book-open">
+
+Read the overview in the [Introduction](/introduction) to understand how pages, navigation, and components fit together.
+
+</Step>
+
+<Step title="Edit core pages and navigation" icon="edit">
+
+Update About, Quickstart, and other starter pages with your own content, then adjust groups and titles in `documentation.json`.
+
+</Step>
+
+<Step title="Connect your APIs and help content" icon="zap">
+
+Replace `openapi.yaml` with your API schema or remove the API Reference tab, and update Help Center templates following the [Quickstart](/quickstart).
+
+</Step>
+
+</Steps>

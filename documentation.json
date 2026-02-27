@@ -19,6 +19,15 @@
             "icon": "rocket",
             "pages": [
               {
+                "title": "About",
+                "path": "about"
+              },
+              {
+                "title": "App features",
+                "path": "app-features",
+                "icon": "sparkles"
+              },
+              {
                 "title": "Introduction",
                 "path": "introduction",
                 "icon": "home"
@@ -32,6 +41,22 @@
                 "title": "Components",
                 "path": "components",
                 "icon": "code"
+              }
+            ]
+          },
+          {
+            "group": "Leads",
+            "icon": "users",
+            "pages": [
+              {
+                "title": "CSV Import",
+                "path": "leads/csv-import",
+                "icon": "file-up"
+              },
+              {
+                "title": "Enrich & Export",
+                "path": "leads/enrich-export",
+                "icon": "wand-sparkles"
               }
             ]
           },

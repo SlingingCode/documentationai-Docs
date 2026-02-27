@@ -1,0 +1,36 @@
+---
+title: CSV Import
+description: Import lead records from CSV files at the leads CSV import route, with column mapping, basic validation, and staging before enrichment or export.
+---
+
+## CSV import overview
+
+Use CSV import to load lead records into the system in bulk. Access the import flow at the `/leads/csv-import` route.
+
+The import flow lets you upload a CSV file, map your columns to lead fields, and review basic validation results before working with the new records.
+
+<Callout kind="info">
+
+This page is a placeholder for the CSV import feature. Behavior and fields may change as the import flow evolves. Check the UI for the most accurate validations and requirements.
+
+</Callout>
+
+## What to prepare
+
+Prepare a clean CSV file that represents one lead per row and uses a consistent delimiter such as a comma.
+
+Typical columns include:
+
+- **Contact details**: first name, last name, email, phone
+- **Company information**: company name, website, industry, company size
+- **Lead context**: source, status, owner, notes
+- **Location data**: city, state or region, country
+- **Identifiers**: internal CRM id, external reference ids
+
+Use a single header row with descriptive column names and avoid mixed data types in the same column.
+
+## What happens after import
+
+After you upload a CSV file at `/leads/csv-import`, the system stages the data and runs basic validation checks, such as malformed rows or missing values in key columns.
+
+The UI shows progress and highlights rows that failed validation so you can review and fix issues. Once the import completes, you can move on to any downstream workflows such as enriching the new leads or exporting filtered segments.

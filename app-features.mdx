@@ -1,0 +1,101 @@
+---
+title: App features
+description: Explore the core features of the Command Center web app, from lead import and enrichment to outreach integrations, tasks, and settings.
+---
+
+## Command Center at a glance
+
+Command Center is a web dashboard for managing leads and coordinating outreach, built on Supabase-authenticated protected routes and a modular React UI.
+
+<Callout kind="info">
+
+This feature inventory reflects what exists in the current codebase. Some areas may be partially implemented, experimental, or hidden behind feature flags.
+
+</Callout>
+
+## Major features
+
+<Columns cols="3">
+
+<Card title="Authentication and protected routes" href="#where-to-find-these-in-the-ui" icon="lock">
+
+Sign in and reset password flows use Supabase auth, with protected routes throughout the app. Unauthenticated users only see the login and reset views; everything else is gated behind session checks and layout guards.
+
+</Card>
+
+<Card title="Dashboard overview" href="#where-to-find-these-in-the-ui" icon="chart-bar">
+
+The main dashboard surfaces ManyReach performance metrics, enrichment credit usage, and other top-level account stats. It acts as the starting point to monitor pipeline health and quickly jump into leads or outreach-related views.
+
+</Card>
+
+<Card title="Leads CSV import" href="#where-to-find-these-in-the-ui" icon="upload">
+
+Upload CSV files, map columns, and stage lead records into the system. The import flow includes progress states and basic validation so you can ingest larger lead lists with feedback on any malformed rows.
+
+</Card>
+
+<Card title="Lead enrichment" href="#where-to-find-these-in-the-ui" icon="users">
+
+Trigger enrichment flows with providers such as Sendr, Reoon, Emailable, and YouTube enrichment. These flows validate emails and fetch supplemental data where configured, and mark leads as enriched for later export or outreach.
+
+</Card>
+
+<Card title="Lead export and outreach prep" href="#where-to-find-these-in-the-ui" icon="send">
+
+Filter and stage enriched leads into export-ready lists aligned with your outreach tools. The export prep views help you clean, tag, and segment leads so downstream campaigns receive validated, better-targeted contacts.
+
+</Card>
+
+<Card title="ManyReach outreach integration" href="#where-to-find-these-in-the-ui" icon="zap">
+
+Connect ManyReach to work with outreach campaigns, sequences, and related performance data. The codebase includes authentication and configuration flows so you can align sending behavior with the leads managed in Command Center.
+
+</Card>
+
+<Card title="Conversations (ManyReach and Instantly)" href="#where-to-find-these-in-the-ui" icon="message-square">
+
+Review conversation threads from ManyReach and Instantly in a unified area. The conversations views emphasize thread context and engagement status, helping you track replies and follow-ups across connected tools.
+
+</Card>
+
+<Card title="Tasks with validation" href="#where-to-find-these-in-the-ui" icon="check-square">
+
+Track todos and Sendr-driven validation tasks tied to your leads and outreach. Tasks include status tracking and associations back to leads so you can connect operational work to specific contacts and campaigns.
+
+</Card>
+
+<Card title="Notifications and activity log" href="#where-to-find-these-in-the-ui" icon="bell">
+
+Receive in-app notifications about imports, enrichments, outreach events, and other key changes. The activity log provides a chronological record of many system and user actions for traceability and debugging.
+
+</Card>
+
+<Card title="Settings and API configurations" href="#where-to-find-these-in-the-ui" icon="settings">
+
+Configure API keys and options for ManyReach, Instantly, Mystrika, Sendr, Reoon, Emailable, and other providers. Settings also include brands, lead sources, enrichment defaults, tags, lists, and blacklists that shape how leads move through the system.
+
+</Card>
+
+<Card title="UI and UX foundations" href="#where-to-find-these-in-the-ui" icon="monitor">
+
+The app uses a responsive sidebar layout, theme provider, command menu, and reusable modals and slideouts. These foundations keep navigation consistent while supporting multi-step flows like imports, enrichment, and outreach setup.
+
+</Card>
+
+</Columns>
+
+## Where to find these in the UI
+
+Use this list to map features to their approximate routes in the Command Center sidebar. Exact behavior and labels may vary slightly depending on account configuration and future refinements.
+
+- **Dashboard overview and top-level metrics** — `/dashboard`.
+- **Task management and validation work** — `/tasks/todo` for general todos and `/tasks/sendr-validation` for Sendr-driven validation tasks.
+- **Notifications and activity feed** — `/notifications` for in-app alerts about imports, enrichments, outreach, and other events.
+- **Conversations and replies** — `/conversations/manyreach` for ManyReach threads and `/conversations/instantly` for Instantly threads.
+- **Lead import and management** — `/leads/csv-import` for CSV uploads and `/leads/enrich` for running enrichment flows on staged leads.
+- **Outreach integrations and sending flows** — `/outreach/manyreach`, `/outreach/instantly`, and `/outreach/mystrika` for provider-specific outreach actions tied to your leads.
+- **System-wide activity log and debugging** — `/log` for a chronological record of key system and user actions.
+- **Virtual assistants and automation** — `/virtual-assistants` exists as an early-stage section for assistant-style workflows that operate on leads and outreach; expect this area to evolve.
+- **AI agents and advanced automations** — `/ai-agents` provides an initial interface for AI-driven agents related to outreach and lead workflows; functionality here is still emerging.
+- **Settings and configuration screens** — additional configuration views exist under `/settings/*`, including areas for user profile, API configurations, brands, enrichment defaults, lead sources, and tags, lists, and blacklists that shape how leads move through the system.

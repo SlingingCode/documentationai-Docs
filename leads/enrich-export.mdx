@@ -1,0 +1,66 @@
+---
+title: Enrich & Export
+description: Understand how the Enrich & Export page helps you enrich staged leads, monitor results, and prepare clean segments for downstream outreach.
+---
+
+## Overview
+
+Enrich and export flows turn raw lead data into clean, segmented lists you can hand off to downstream tools for outreach.
+
+Users can reach the Enrich & Export app page either by navigating to route `/leads/enrich` or by clicking in the menu: `Leads` -> `Enrich & Export`.
+
+<Callout kind="info">
+
+This feature set is evolving. Details may change as enrichment providers, filters, and export destinations mature.
+
+</Callout>
+
+## What you do on the Enrich & Export page
+
+The Enrich & Export page orchestrates enrichment and export preparation for your staged leads.
+
+Depending on your configuration, you typically:
+
+- **Run enrichment** on staged leads using your currently enabled providers.
+- **Monitor enrichment progress and results**, so you see when a batch is still running and when it finishes.
+- **Review enriched data** to confirm that new fields, scores, and attributes look reasonable before you move leads downstream.
+- **Prepare for export and segmenting** by deciding which leads you want to keep, drop, or group into specific lists for outreach tools.
+
+Use this page whenever you ingest new leads and want to turn them into export-ready, enriched records.
+
+## Enrichment
+
+Enrichment adds missing or higher-quality data to staged leads before you export or contact them.
+
+The primary route for enrichment is the in-app page at `/leads/enrich`, which runs enrichment flows on staged leads using your current configuration.
+
+Configured enrichment may involve one or more providers, such as:
+
+- Sendr for email discovery or validation
+- Reoon for email validation and quality checks
+- Emailable for deliverability scoring
+- YouTube enrichment for pulling public channel or creator details
+
+Each provider contributes different data and may follow different rules. Treat providers as complementary sources that collectively improve the quality and richness of your lead records.
+
+## Export and outreach preparation
+
+Export and outreach preparation use enriched data to decide which leads you want to send to your outreach tools.
+
+After enrichment, you typically:
+
+- Filter out low-quality, invalid, or incomplete leads
+- Segment leads into meaningful buckets (for example, by geography, role, or score)
+- Tag leads with statuses or campaigns to keep future activity organized
+- Build export-ready lists aligned with specific outreach tools or sequences
+
+Export focuses on taking these curated lists and handing them off to your next system in a consistent, traceable way.
+
+## Suggested workflow
+
+Use this high-level flow when working with new lead data:
+
+- **Import**: Stage raw leads from your source system or file.
+- **Enrich**: Open `/leads/enrich` (or `Leads` -> `Enrich & Export`) to run enrichment with your configured providers.
+- **Review**: Filter, segment, and tag enriched leads; confirm they meet your quality bar.
+- **Export**: Create export-ready lists and send them to your outreach tools or pipelines.
